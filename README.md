@@ -11,3 +11,10 @@ Muhammad Sarmad
 
 ## Description
 This project contains Python commands and their outputs. 
+
+## Learning Outcomes
+
+- Understand Git repositories and commits.
+- Track project changes using Git.
+- Work with branches and remote repositories.
+- Collaborate using GitHub Issues and Pull Requests.
